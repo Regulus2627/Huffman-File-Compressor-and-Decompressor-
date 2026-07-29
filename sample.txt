@@ -1,0 +1,8 @@
+This is a test file for Huffman compression.
+Huffman coding is a lossless compression algorithm.
+It assigns variable-length codes to characters based on their frequency.
+More frequent characters get shorter codes.
+This is how ZIP, GZIP, PNG, and MP3 achieve compression.
+The greedy algorithm always picks the two smallest frequency nodes.
+This guarantees optimal prefix-free codes.
+Hello Huffman World!
